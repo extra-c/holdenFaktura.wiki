@@ -1,5 +1,6 @@
 ### Välkommen till holdenFaktura wiki!
 
+# Vanliga Frågor & Svar
 **Vilka krav finns det för att använda holdenFaktura?**<br>
 Minst jQuery 1.11.1<br>
 Minst BootstrapJS 3.3.0<br>

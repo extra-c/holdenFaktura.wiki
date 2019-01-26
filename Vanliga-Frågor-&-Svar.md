@@ -1,5 +1,9 @@
 ### Välkommen till holdenFaktura wiki!
 
+**Vilka krav finns det för att använda holdenFaktura?**<br>
+Minst jQuery 1.11.1<br>
+HTML<br>
+
 **Går det att ändra valuta?**<br>
 Nej, men detta kommer i nästa uppdatering.
 

@@ -1,4 +1,4 @@
-### Välkommen till holdenFaktura wiki!
+Välkommen till holdenFaktura wiki!
 
 # Vanliga Frågor & Svar
 **Vilka krav finns det för att använda holdenFaktura?**<br>

@@ -1,14 +1,13 @@
 Välkommen till holdenFaktura wiki!
 
 # Vanliga Frågor & Svar
+**Är det kostnadsfritt att använda detta?**<br>
+Ja.
+
 **Vilka krav finns det för att använda holdenFaktura?**<br>
 Minst jQuery 1.11.1<br>
 Minst BootstrapJS 3.3.0<br>
 HTML<br>
-
-**Är det kostnadsfritt att använda detta?**<br>
-Ja.
-
 
 **Går det att ändra valuta?**<br>
 Nej, men detta kommer i nästa uppdatering.
